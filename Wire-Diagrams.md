@@ -1,0 +1,1 @@
+![](file:///Users/ilyamakovoz/Documents/aA-homeworks/W7D3/Wire%20diagrams%20strava/Create%20workout%20form.png)
