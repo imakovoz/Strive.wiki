@@ -1,5 +1,4 @@
-{
-entities: {
+
       post: {
           id: {
             id
@@ -80,23 +79,4 @@ entities: {
             belongs_to users through photo_join_table
               }
             }
-          }
-        ui: {
-       modal: [workout_modal]
-    dropdown: [dashboard, training, explore, profile, create] (header)
-    dropdown: [distance, hr, min, sec, elevation, activity, date, time, sub_activity, options] (add_workout)
-    dropdown: [activity, sub_activity, options] (edit_workout)
-       radio: [tags, private] (add_workout)
-       radio: [tags, private, leaderboard] (edit_workout)
-    toggle: [activity_toggle, goals activity_toggle] (dashboard)
-    toggle: [display_toggle, goals activity_toggle] (profile)
-            }
-    errors: {
-       login: ["Please include an '@' in the email address. {string} is missing an '@'.", "The username or password did not match. Please try again."]
-     workout: ["You must specify an activity title"]
-            }
-   session: {
-          id
-          user_id
-            }
-}
+          
