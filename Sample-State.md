@@ -1,3 +1,4 @@
+```js
 {
 entities: {
       post: {
@@ -145,3 +146,4 @@ entities: {
           id: 1
             }
 }
+```
