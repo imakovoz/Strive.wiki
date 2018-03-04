@@ -1,1 +1,7 @@
-https://ilyamakovoz.imgur.com/all/
+![](https://imgur.com/qA31tz8)
+![](https://imgur.com/wgdwrn1)
+![](https://imgur.com/fJZyRhJ)
+![](https://imgur.com/eCdD04p)
+![](https://imgur.com/z9hHgqG)
+![](https://imgur.com/e5gESFJ)
+![](https://imgur.com/qykXOXV)
