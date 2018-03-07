@@ -26,12 +26,11 @@
 
 + `author_id` references `users`  
   
-## `workout`
+## `workouts`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `post_id`         | integer   | not null, indexed, foreign key | 
 | `distance`        | string    | not null                       |
 | `distance_uom`    | string    | not null                       |
 | `duration`        | string    | not null                       |
@@ -44,5 +43,19 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `post_id` references `posts`
+
+## `routes`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `workout_id`         | integer   | not null, indexed, foreign key |
+| `title`              | string    | not null                       |
+| `description`        | text      | not null                       |
+| `estimated_duration` | integer   | not null                       |
+| `distance`           | integer   | not null                       |
+| `elevation_gain`     | integer   | not null                       |
+
+
++ `workout_id` references `workouts`  
+
   
